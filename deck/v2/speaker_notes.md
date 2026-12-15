@@ -61,3 +61,9 @@ We can prove this with a lab rig costing an estimated twenty to twenty-five thou
 # 11_impact_team
 
 Every tunnel already needs a fibre, so let's make it a lifeline. This works in road, rail and metro tunnels, hydro and irrigation tunnels, mines and utility tunnels. One interrogator covers around forty kilometres of fibre, and a single cable gives warning, location and rescue communication. The same box stays on as permanent tunnel health monitoring, and on telecom routes it becomes FiberGuard, catching digging before a fibre cut for Nokia's operator customers. We are Team Backscatter from the ECE department at SRM Kattankulathur: Garvit Gupta, team lead for system and AI, Venkat Karthik on optics and hardware, and Naman Gautam on signal processing and the dashboard.
+
+---
+
+# 12_thank_you
+
+Thank you for your time. Every tunnel already needs a fibre, so let us make it a lifeline. We would be glad to take your questions.

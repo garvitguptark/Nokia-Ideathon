@@ -70,7 +70,7 @@ def page(n,role,body,title=None,kicker=None,stand=None,chrome=True):
     if chrome:
         s+=G('footer',(64,672,1152,36),L(64,676,1216,676,DIV),
              T(64,700,'TUNNELLIFELINE  ·  TEAM BACKSCATTER  ·  NOKIA IDEATHON 2026',12,MONO,TX2,ls=1),
-             T(1216,700,f'SHEET {n:02d} / 11',12,MONO,TX2,anchor='end',ls=1),role='footer')
+             T(1216,700,f'SHEET {n:02d} / 12',12,MONO,TX2,anchor='end',ls=1),role='footer')
     return s+body+'</svg>'
 
 def worker(x,floor,h=46,c=TX):
@@ -150,7 +150,7 @@ b+=G('cover-standfirst',(64,292,800,50),T(64,310,['Distributed Acoustic Sensing 
 b+=G('title-block',(912,48,304,120),R(912,48,304,120,BG,PRI,1),L(912,80,1216,80,PRI,1),L(912,136,1216,136,PRI,1),
      T(924,69,'TEAM BACKSCATTER',15,MONO,TX,ls=1),
      T(924,102,['SRM Institute of Science and Technology','Kattankulathur · Dept. of ECE'],13,SANS,TX2,lh=1.35),
-     T(924,157,'FIBRE SENSING + AI · SHEET 01/11',12,MONO,TX2))
+     T(924,157,'FIBRE SENSING + AI · SHEET 01/12',12,MONO,TX2))
 b+=tunnel(64,380,1152,300,'cover')
 pages['01_cover']=page(1,'cover',b,kicker='NOKIA IDEATHON 2026  ·  FIBRE SENSING + AI',chrome=False)
 
@@ -362,7 +362,17 @@ for i,(n,r,role) in enumerate(team):
     b+=card(f'member-{i+1}',x,436,360,150,icon('helmet',x+24,460,34,ACC if i==0 else PRI),T(x+72,484,n,26,SERIF,TX),
             T(x+24,530,r,15,MONO,TX2,ls=1),T(x+24,560,role,18,SANS,TX2))
 b+=G('contact',(64,604,1152,30),T(64,626,'Team lead: garvit.gupta.rk@gmail.com',17,MONO,TX2))
-pages['11_impact_team']=page(11,'ending',b,'Every tunnel already needs a fibre. Let’s make it a lifeline.','03 · THE CASE')
+pages['11_impact_team']=page(11,'content',b,'Every tunnel already needs a fibre. Let’s make it a lifeline.','03 · THE CASE')
+
+# ---------- P12 thank you
+b=G('ty-fibre',(64,330,1152,90),R(64,374,980,3,CY,filt='glow'),C(1044,375,7,ACC),
+    *[C(1044,375,r,stroke=ACC,sw=1.5,so=o) for r,o in [(18,0.9),(32,0.6),(46,0.35)]])
+b+=G('ty-title',(64,170,900,124),T(64,256,'Thank you',96,SERIF,TX))
+b+=G('ty-line',(64,446,1000,40),T(64,476,'Every tunnel already needs a fibre. Let’s make it a lifeline.',26,SERIF,CY,italic=True))
+b+=G('ty-questions',(64,520,700,30),T(64,544,'We’d be glad to take your questions.',20,SANS,TX2))
+b+=G('ty-contact',(64,580,1152,60),T(64,600,'TEAM BACKSCATTER  ·  GARVIT GUPTA · VENKAT KARTHIK · NAMAN GAUTAM',13,MONO,TX2,ls=1),
+     T(64,628,'garvit.gupta.rk@gmail.com  ·  SRM IST Kattankulathur, Dept. of ECE',15,MONO,TX))
+pages['12_thank_you']=page(12,'ending',b,kicker='TUNNELLIFELINE  ·  NOKIA IDEATHON 2026')
 
 os.makedirs(OUT,exist_ok=True)
 for k,v in pages.items():
